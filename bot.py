@@ -118,7 +118,7 @@ async def finalize_review(callback: types.CallbackQuery, state: FSMContext):
         f"✅ **ОТЗЫВ ЗАВЕРШЕН**\nРейтинг: {stars}\nАвтор: @{callback.from_user.username}"
     )
     await callback.message.edit_text(f"✨ Спасибо за оценку {stars}! Обращайтесь еще.")
-    await callback.message.answer("Связь: @твой_ник", reply_markup=ReplyKeyboardRemove())
+    await callback.message.answer("Связь: @pingvin4ikpororo ", reply_markup=ReplyKeyboardRemove())
     await state.clear()
 
 # =================================================================
